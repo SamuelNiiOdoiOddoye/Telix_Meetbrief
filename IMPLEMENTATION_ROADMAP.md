@@ -4,8 +4,9 @@
 
 ### Existing architecture
 
-- The repository currently contains design artifacts only: six HTML screens, one design-system document, `README.md`, `LICENSE`, `design.zip`, and `.gitignore`.
-- No React/Vite frontend, Django backend, package manifest, database configuration, application tests, or CI configuration is present.
+- The repository contains supplied design artifacts plus an existing React/Vite frontend and Django backend scaffold.
+- The application-relevant baseline includes frontend and backend package manifests, modular Django app directories, environment templates, PostgreSQL-oriented settings, and a Docker Compose PostgreSQL service.
+- Application implementation and tests may be incomplete even though the foundation is present; the audit must validate each feature rather than assuming the scaffold is complete.
 - Git has a clean application-relevant baseline except for an existing modification to `.gitignore` that ignores `design/` and `design.zip`.
 - The current branch is `main`; no additional local branches are present.
 - PostgreSQL, Docker, and Django are not available in the inspected environment. Node.js 24.8.0 and npm 11.6.0 are available; Python 3.13.5 is available.
@@ -26,8 +27,8 @@ The supplied HTML references Tailwind-oriented utility and custom classes, but t
 
 ### Missing functionality
 
-- Frontend application and routing
-- Backend project and API
+- Complete frontend routing and design implementation
+- Complete backend domain/API implementation
 - Authentication and private workspaces
 - Meeting/transcript persistence
 - File parsing and normalization
