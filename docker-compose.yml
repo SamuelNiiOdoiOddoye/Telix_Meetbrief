@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: telix_meetbrief
+      POSTGRES_USER: telix
+      POSTGRES_PASSWORD: telix
+    ports:
+      - "5432:5432"
+    volumes:
+      - telix_postgres:/var/lib/postgresql/data
+
+volumes:
+  telix_postgres:
